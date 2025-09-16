@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Application form</title>
+    <h1><b>HTML-Only:Mega Application Form</b></h1><br>
+</head>
+
+<body>
+    <form>
+        <b>Rules:</b> Use only valid inputs. All starred fields are required. Read <i>titles</i> for hints. No
+        Javascript.<br><br>
+        <fieldset>
+
+            <legend>Account</legend>
+            <ul>
+                <li><label for="">Username </li><br>
+
+                <input type="text" placeholder=""></label><br><br>
+                <li><label for="">Password </li><br>
+                <input type="text" placeholder=""></label><br><br>
+                <li><label for="">Applying as</label></li><br>
+
+                <select name="proffesion" id="proffesion">
+                    <option value="">Choose one</option>
+                    <option value="Student">Student</option>
+                    <option value="Graduate">Graduate</option>
+                    <option value="Experienced">Experienced</option>
+                </select>
+            </ul>
+        </fieldset>
+        <fieldset>
+
+            <legend>Personal Information</legend>
+            <ul>
+                <li><label for="">Full Name </li><br>
+
+                <input type="text" placeholder=""></label><br><br>
+                <li><label for="start">Date of birth</label></li><br>
+                <input type="date" id="dateofbirth" name="trip-start" value="yyyy-mm-dd" min="2000-01-01"
+                    max="2025-09-06" /><br><br>
+                <li>Gender<br><br>
+                    <label for=""><input type="radio" name="gender">Male</label>
+                    <label for=""><input type="radio" name="gender">Female</label>
+                    <label for=""><input type="radio" name="gender">Other</label>
+                </li><br><br>
+
+                <label for="">Govt ID (PAN format)</label><br><br>
+                <input type="text" placeholder="ABCDE1234F">
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>Contact & Address</legend>
+            <ul>
+                <li><label for="">Email</label></li><br>
+                <input type="text" placeholder="you@example.com"><br><br>
+                <li><label for="">Phone(India)</label></li><br>
+                <input type="text" placeholder="+91 9XXXXXXXXX"><br><br>
+                <label for="">Portfolio URL (HTTPS only)</label><br><br>
+                <input type="text" placeholder="https://example.com"><br><br>
+                <li><label for="">Country</label></li><br>
+                <input type="text" placeholder="Start typing..."><br><br>
+                <label for="">State/UT (India)</label><br><br>
+                <input type="text" placeholder="e.g., Maharashtra"><br><br>
+                <label for="">PIN Code</label><br><br>
+                <input type="text" placeholder="6-digit PIN"><br><br>
+                <li><label for="">Address</label></li><br>
+                <textarea placeholder="Flat / House no , Street , Area"></textarea><br><br>
+
+
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>Education & Skills</legend>
+            <ul>
+                <li><label for="">Highest Qualification</label></li><br>
+                <select name="qualification" id="qualification">
+                    <option value="">Select one</option>
+                    <option value="10th">10th</option>
+                    <option value="12th">12th</option>
+                    <option value="graduate">Graduate</option>
+                </select><br><br>
+                <label for="">CGPA (0-10)</label><br><br>
+                <input type="text" placeholder="e.g., 8.23"><br><br>
+                <li><label for="">Primary skill</label></li><br>
+                <select name="skills" id="skill">
+                    <option value="">Pick one</option>
+                    <option value="webdev">Web dev</option>
+                    <option value="dsa">DSA</option>
+                    <option value="cp">CP</option>
+                </select><br><br>
+                <label for="other-skills">Other Skills (choose multiple)</label><br><br>
+
+                <select name="options" multiple>
+                    <option value="HTML">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="Javascript">Javascript</option>
+                    <option value="Typescript">Typescript</option>
+                    <option value="react">React</option>
+                    <option value="node">Node.js</option>
+                    <option value="django">Django</option>
+                </select><br><br>
+                <label for="">Quick add via datalist</label><br><br>
+                <input type="text" placeholder="Start typing a skill"><br><br>
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>Availability & Preferences</legend>
+            <ul>
+                <li><label for="st">Earliest Start Date</label></li><br>
+                <input type="date" id="dateofbirth" name="start" value="yyyy-mm-dd" min="2000-01-01"
+                    max="2025-09-06" /><br><br>
+                <label for="interview">Preferred Interview Time</label><br><br>
+                <input type="time" id="interview" name="appointment" min="00:00" max="23:59" required /><br><br>
+                <label for="">Time Zone</label><br><br>
+                <select name="time" id="time">
+                    <option value="kolkata">Asia/Kolkata(IST)</option>
+                    <option value="USA">New York(USA)</option>
+                    <option value="china">Beijing(China)</option>
+                </select><br><br>
+                <p>Brand Color Preference</p>
+                <div>
+                    <input type="color" id="foreground" name="foreground" value="#e66465" />
+                    <label for="foreground"></label>
+                </div><br><br>
+                <p>Expected CTC (Lakhs/Year)</p>
+                <div>
+                    <input type="range" id="salary" name="salary" min="0" max="40" />
+                    <label for="salary"></label>
+                </div><br>
+                (We know you want 40 😊)
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>Documents</legend>
+            <ul>
+                <li><label for="resume">Upload Resume(PDF)</label><br><br>
+                    <input type="file" id="resume" name="resume" accept="image/png, image/jpeg" />
+                </li><br><br>
+                <label for="avatar">Profile photo (JPG/PNG)</label><BR><BR>
+                <input type="file" id="avatar" name="avatar" accept="image/png, image/jpeg" /><br><br>
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>Short answers</legend>
+            <ul>
+                <li><label for="">Why should we consider you?</label></li><br>
+                <textarea placeholder="Write atleast 30 characters..."></textarea><br><br>
+                <label for="">Referral code (pattern : ABC -1234)</label><BR><BR>
+                <input type="text" placeholder="ABC -1234"><br><br>
+            </ul>
+        </fieldset><br>
+
+        <ul>
+            <li>Optional Survey (expand)</li>
+       <br>
+        <div>
+            <input type="checkbox" id="confirm" name="confirm">
+            <label for="confirm"> * I confirm all the information is accurate and I accept the terms.</label>
+        </div><br>
+        <input type="submit" value="Submit Application" />
+        <input type="reset" value="Reset" /> </ul>
+
+    </form>
+
+
+</body>
+
+</html>
